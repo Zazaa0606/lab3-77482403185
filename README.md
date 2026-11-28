@@ -1,4 +1,4 @@
-# Bộ nhân mul16 – <Nguyen Nguyen Gia Kiet>, <77482403185>
+# Lab 3 - <Nguyen Nguyen Gia Kiet> - <77482403185> - repo bo nhan
 
 Repo `lab3-<MSSV>`: Lab 3, sau đó dùng tiếp cho các lab bộ nhân. Đặc tả: `doc/dac-ta.md`.
 
