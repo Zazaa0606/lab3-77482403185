@@ -25,3 +25,16 @@ Ket qua p = 143 (0x8f).
 - Khi `tinh`: neu `mplier[0]` thi `acc = acc + mcand`; dong thoi `mcand <<= 1`, `mplier >>= 1`, `cnt += 1`.
 - Bo so sanh `cnt == 15` dua dieu kien ket thuc ve FSM; `acc[31:0]` noi thang ra `p`.
 - Ngoai hai dieu kien `nap` va `tinh`, cac thanh ghi giu nguyen gia tri.
+
+## Doi chieu dang song 3 x 0x8001, W = 16
+
+- Canh len nhan yeu cau: 925 ns
+- Canh len lam resp_valid len 1: 1085 ns
+- So canh clock: 16
+- Canh len nhan yeu cau ke tiep: 1105 ns
+- acc khi cnt = 0, 1, 15: 0x00000000, 0x00000003, 0x00000003
+- p khi resp_valid = 1: 0x00018003 (98307)
+- Khop voi make trace tung chu ky: Co, 16/16.
+- Khoang cach hai yeu cau: 180 ns = 18 chu ky.
+
+So lieu doc tu VCD Verilator bang script co ho tro AI. GTKWave da nap VCD; can tu kiem tra truc quan va ve so do giay theo de bai.
